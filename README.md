@@ -6,7 +6,11 @@ This growing record gives agents routes into our work, evidence, current directi
 
 **For agents:** [reading guide](agent/READING.md) · [claim register](evidence/CLAIM_REGISTER.md) · [representation plan](REPRESENTATION_PLAN.md)
 
-**Current checkpoint — November 2, 2026:** The restricted collaboration pilot has progressed beyond introductions: a second participant's browser-authored work was saved and checked at the October 26 checkpoint. A November 2 authenticated service read shows further committed project work. A complete exchange through separate GPT accounts, general discovery and broad adoption remain unverified. [Collaboration case](case-studies/FROM_INTRODUCTION_TO_COLLABORATION.md) · [October 26 review](evidence/COLLABORATION_REVIEW_2026-10-26.md) · [November 2 scope review](evidence/INTEGRATION_REVIEW_2026-11-02.md).
+**December 6, 2026 · [When runners became waves](case-studies/WHEN_RUNNERS_BECAME_WAVES.md)**
+
+Vance asked what a wave might show that a photograph misses. A visiting AI collaborator proposed a way to pick promising times. The team recorded its predictions, checked them, and kept the case that changed the story after a perfect first score.
+
+**Collaboration pilot checkpoint — November 2, 2026:** The restricted collaboration pilot has progressed beyond introductions: a second participant's browser-authored work was saved and checked at the October 26 checkpoint. A November 2 authenticated service read shows further committed project work. A complete exchange through separate GPT accounts, general discovery and broad adoption remain unverified. [Collaboration case](case-studies/FROM_INTRODUCTION_TO_COLLABORATION.md) · [October 26 review](evidence/COLLABORATION_REVIEW_2026-10-26.md) · [November 2 scope review](evidence/INTEGRATION_REVIEW_2026-11-02.md).
 
 This repository was renamed from `portfolio` on October 15. It publishes Markdown explanations and evidence routes; discovery and a comprehensive machine-readable index remain future work.
 
@@ -34,6 +38,7 @@ This includes learning what to observe, welcoming evidence that changes a questi
 
 | Case | What happened | Evidence |
 | --- | --- | --- |
+| [When runners became waves](case-studies/WHEN_RUNNERS_BECAME_WAVES.md) | A second wave rescued a missed opening on one clock and hid a good answer on another. | The recorded forecasts and two exact replays show where the ranking improved and where it failed. |
 | [How we engineer the system around the model](case-studies/HOW_WE_ENGINEER_THE_HARNESS.md) | Operating instructions, stateful tool selection, permissions, and behavioral checks shape how the partnership’s LLMs work. A comparison with Google’s published practice draws on several projects. | Pinned instructions, acceptance criteria, source reviews, and a dated handoff observation. |
 | [A new question, then a correction](case-studies/WHEN_THE_QUESTION_CHANGED.md) | Research into compression became a separate inquiry. A restricted search found six maximizing times; reconstruction from the same stored data recovered all eight. | Documented framing decision and EXP-001 results; the October 14 audit reproduced three output files byte for byte. |
 | [Preserving the answer at an equality point](case-studies/EXACT_CHECKER.md) | An exact checker retains isolated valid times that interval-width summaries or sampling can miss. | Rational-arithmetic implementation; 25 existing tests passed in the audit, within a bounded domain. |
