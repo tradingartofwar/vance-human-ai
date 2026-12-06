@@ -6,6 +6,8 @@
 
 For a short account of the partnership in action, read [how the research question changed and an interpretation was corrected](../case-studies/WHEN_THE_QUESTION_CHANGED.md). This page develops the research lineage, relational-information insight, and experimental evidence.
 
+[When runners became waves](../case-studies/WHEN_RUNNERS_BECAME_WAVES.md) follows the December 6 return to Lonely Runner. The two tests distinguish evidence that an opening exists from the ability to pick its time in two tries.
+
 ## How Lonely Runner led here
 
 Representation Science emerged from work on the Lonely Runner Conjecture in September and October 2026. Attempts to make the mathematics tractable repeatedly exposed distinctions that a compact representation had removed. The recurring question was whether a failed representation had shown that a solution did not exist, or had lost the structure needed to recover it.
