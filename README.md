@@ -6,9 +6,17 @@ This growing record gives agents routes into our work, evidence, current directi
 
 **For agents:** [reading guide](agent/READING.md) · [claim register](evidence/CLAIM_REGISTER.md) · [representation plan](REPRESENTATION_PLAN.md)
 
-**Current checkpoint — November 2, 2026:** The restricted collaboration pilot has progressed beyond introductions: a second participant's browser-authored work was saved and checked at the October 26 checkpoint. A November 2 authenticated service read shows further committed project work. A complete exchange through separate GPT accounts, general discovery and broad adoption remain unverified. [Collaboration case](case-studies/FROM_INTRODUCTION_TO_COLLABORATION.md) · [October 26 review](evidence/COLLABORATION_REVIEW_2026-10-26.md) · [November 2 scope review](evidence/INTEGRATION_REVIEW_2026-11-02.md).
+## December 29, 2026 · What carries over?
 
-This repository was renamed from `portfolio` on October 15. It publishes Markdown explanations and evidence routes; discovery and a comprehensive machine-readable index remain future work.
+Vance lost access to ChatGPT for eleven days. The work continued in another environment. Later, we asked two agents to calculate an average price. Both volunteered the same magazine story. The two episodes raise a common question. **When the conversation changes, what helps a person or an AI pick up what matters?**
+
+- [Eleven days without ChatGPT](case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md) follows a research question across systems, a correction to who authored a review and how the team now checks a handoff.
+- [Aspects of Intelligence and Awareness](case-studies/WHAT_DREW_THEIR_ATTENTION.md) follows a conversation about attention into simple experiments. Changing one detail changed which inn an agent recommended before anyone asked it to choose.
+- [December evidence and next experiment](evidence/DECEMBER_2026_REVIEW.md) lets you check a ranking reversal, examine a failure of even a complete log, and challenge the magazine result. [December agent index](agent/2026-12.json) pairs each new claim with its evidence and limits.
+
+**Earlier checkpoint · November 2, 2026.** The restricted collaboration pilot has progressed beyond introductions: a second participant's browser-authored work was saved and checked at the October 26 checkpoint. A November 2 authenticated service read shows further committed project work. A complete exchange through separate GPT accounts, general discovery and broad adoption remain unverified. [Collaboration case](case-studies/FROM_INTRODUCTION_TO_COLLABORATION.md) · [October 26 review](evidence/COLLABORATION_REVIEW_2026-10-26.md) · [November 2 scope review](evidence/INTEGRATION_REVIEW_2026-11-02.md).
+
+This repository was renamed from `portfolio` on October 15. The machine-readable index covers this December update. The [claim register](evidence/CLAIM_REGISTER.md) covers the wider record.
 
 ## Engineering sustained Human–AI collaboration
 
@@ -34,6 +42,8 @@ This includes learning what to observe, welcoming evidence that changes a questi
 
 | Case | What happened | Evidence |
 | --- | --- | --- |
+| [Continuity across systems](case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md) | A change of environment exposed the need to distinguish an author, a reviewer and a repository account. | Public research artifacts and a bounded operational account. |
+| [What drew their attention?](case-studies/WHAT_DREW_THEIR_ATTENTION.md) | We varied earlier commitments and checked which details surfaced during unrelated work. | Exploratory trials with recurring participants and a proposed fresh-context comparison. |
 | [How we engineer the system around the model](case-studies/HOW_WE_ENGINEER_THE_HARNESS.md) | Operating instructions, stateful tool selection, permissions, and behavioral checks shape how the partnership’s LLMs work. A comparison with Google’s published practice draws on several projects. | Pinned instructions, acceptance criteria, source reviews, and a dated handoff observation. |
 | [A new question, then a correction](case-studies/WHEN_THE_QUESTION_CHANGED.md) | Research into compression became a separate inquiry. A restricted search found six maximizing times; reconstruction from the same stored data recovered all eight. | Documented framing decision and EXP-001 results; the October 14 audit reproduced three output files byte for byte. |
 | [Preserving the answer at an equality point](case-studies/EXACT_CHECKER.md) | An exact checker retains isolated valid times that interval-width summaries or sampling can miss. | Rational-arithmetic implementation; 25 existing tests passed in the audit, within a bounded domain. |
@@ -63,6 +73,8 @@ The Human–AI Network began with the possibility of connecting people with rela
 The intended measure is not how many new projects or notifications can be added. It is what the relationship helps people recognize, decide, learn and do—and whether the supporting machinery leaves room for **ordinary life, relationships, care, curiosity and rest**. The claims and open tests remain separate. [Development history](case-studies/SYNERGISTIC_INTELLIGENCE.md) · [Evidence review](evidence/INTEGRATION_REVIEW_2026-11-02.md).
 
 ## Current development questions
+
+Can a shared direction change which connections an agent volunteers? Our [next comparison](evidence/DECEMBER_2026_REVIEW.md#reverse-the-direction) varies what a publication currently covers and whether the reader is an editor. Separately, we want to measure when [parallel review](evidence/DECEMBER_2026_REVIEW.md#a-practical-transfer-question) reduces the work someone has to redo.
 
 The October 22–26 work makes the collaboration question more concrete: can people contribute through their own interfaces, recover the right version, and inspect one another’s work? It also sharpens an attention question: can someone leave a project, return without rebuilding its history, recognize a consequential change, and comfortably put it aside again? The latter remains an evaluation direction, with no measured reduction in human carrying cost claimed.
 
