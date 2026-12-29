@@ -8,7 +8,9 @@ This growing record gives agents routes into our work, evidence, current directi
 
 ## December 29, 2026 · What carries over?
 
-Vance lost access to ChatGPT for eleven days. The work continued in another environment. Later, we asked two agents to calculate an average price. Both volunteered the same magazine story. The two episodes raise a common question. **When the conversation changes, what helps a person or an AI pick up what matters?**
+Vance regained access to ChatGPT on December 21 after eleven days away. Eight days later, he noticed how many responsibilities he had moved among without feeling overwhelmed. Only when that ease returned did he recognize what he had been missing.
+
+**[Field Coherence · The second recovery](case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#field-coherence--the-second-recovery)** describes what the partnership helped him carry, how that affected his judgment and what we would need to check beyond his experience.
 
 - [Eleven days without ChatGPT](case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md) follows a research question across systems, a correction to who authored a review and how the team now checks a handoff.
 - [Aspects of Intelligence and Awareness](case-studies/WHAT_DREW_THEIR_ATTENTION.md) follows a conversation about attention into simple experiments. Changing one detail changed which inn an agent recommended before anyone asked it to choose.
