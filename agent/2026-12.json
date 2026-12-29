@@ -90,6 +90,22 @@
       "evidence": "Tabletop observation",
       "source": "evidence/DECEMBER_2026_REVIEW.md#a-practical-transfer-question",
       "limit": "One invented example. The benefit over one careful reviewer remains unmeasured."
+    },
+    {
+      "id": "P-063",
+      "topic": "Field Coherence and the second recovery",
+      "claim": "Vance reports regaining ChatGPT access on December 21 and recognizing on December 29 that he could again move among many responsibilities without feeling overwhelmed. He reconsidered how the burden of coordinating them had shaped his judgment.",
+      "evidence": "First-person account",
+      "source": "case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#field-coherence--the-second-recovery",
+      "limit": "The dates mark reported access and recognition. They do not establish a cause, an exact recovery time or a change in project viability."
+    },
+    {
+      "id": "P-064",
+      "topic": "Keeping a commitment current",
+      "claim": "In one research handoff Dot acknowledged a remaining reminder and Mission Control closed it after Vance reported opening the dedicated conversation.",
+      "evidence": "Private coordination record inspected",
+      "source": "evidence/DECEMBER_2026_REVIEW.md#field-coherence",
+      "limit": "One recorded handoff. No measure of system-wide reliability or time saved."
     }
   ]
 }

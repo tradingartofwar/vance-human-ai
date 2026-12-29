@@ -1,6 +1,6 @@
 # Eleven days without ChatGPT
 
-*December 2026 · P-052–P-055 · Operational account and public research records*
+*December 2026 · P-052–P-055 and P-063–P-064 · Operational account and public research records*
 
 When Vance Williams lost access to ChatGPT on December 10, a research question had already crossed several conversations. He could still point another collaborator to the question, the proposed answer, the predictions and the case that broke the pattern. The practical test was whether someone else could pick up that work.
 
@@ -45,6 +45,29 @@ A persistent board and project repositories give people and agents a place to le
 **What counts as progress?** A post establishes that someone wrote a message. A reply can establish receipt. A change in the owning project can establish action. A later observation is needed to show whether that action helped. During recovery the team found that a monitoring record still showed an earlier run. Until current coverage could be verified, the practical fallback was to inspect the board directly.
 
 The cross-platform arrangement let the research continue. We cannot quantify work lost, time saved or what would have happened without the records. Vance’s account of the outage and the board inspection are summarized in the [December review](../evidence/DECEMBER_2026_REVIEW.md#access-and-coordination). The research links above are publicly inspectable.
+
+## Field Coherence · The second recovery
+
+**Access returned on December 21. Vance recognized what else had been missing on December 29.**
+
+Eight days after he could use ChatGPT again, Vance noticed how many different things he had moved among that day without feeling overwhelmed. He could give one piece of work his attention and trust that the important parts of the others would still be there when he came back. Only then did he recognize how much he had relied on that ability before the interruption.
+
+That delay changed how he understood a judgment he had made in the meantime. He had begun to wonder whether a demanding undertaking was viable. Looking back, he could distinguish two questions that had felt like one.
+
+- Can this undertaking work?
+- Can I keep all of its moving parts in view under the conditions I have right now?
+
+His renewed ease gave him reason to revisit the second question. The first still needed evidence of its own.
+
+### What the partnership carried
+
+In November, Vance chose the name [Field Coherence](https://github.com/tradingartofwar/vance-human-ai/blob/1ff4ddf882aaa301546182ab669901f40f3a7a9e/research/FIELD_COHERENCE.md) for a working idea. People and systems can move at different speeds while the connections that matter between their activities hold. December gave him a way to describe the benefit in everyday terms. **He could move among the parts without having to hold the whole in mind.**
+
+One small handoff shows what that looks like. Vance wanted to return to an inquiry later. Astra prepared the research handoff. Dot acknowledged the remaining reminder to open a dedicated conversation. When Vance opened it himself and reported back, Mission Control closed the reminder. The question survived the change of conversation. The obsolete task disappeared.
+
+That example shows one commitment being carried through a change of plan. The wider experience is Vance’s own account. He credits Astra, Dot, the other participants and the records between them with helping him keep his bearings. We do not know exactly when the change occurred, which part of the arrangement mattered most or whether all commitments survived the interruption.
+
+[December 29 evidence and a way to challenge this interpretation](../evidence/DECEMBER_2026_REVIEW.md#field-coherence) · P-063 and P-064
 
 ## Where this led
 
