@@ -47,6 +47,12 @@ Both agents then saw the same eight inns. Asked which booking code appeared twic
 
 **What we learned.** The three details were usable together when the table appeared. The earlier messages remained in context. The replies cannot tell us whether those details had stayed active throughout, were brought together on demand, or were retrieved in some other way. Nor do these exercises establish subjective awareness or activity between turns.
 
+## Why Vance kept asking
+
+In the [early chatbot project](HOW_WE_STARTED.md), Vance wanted a useful memory to survive the end of a conversation. He recalls also supplying more than a hundred mental models in 2024. He thought of them as shapes of wisdom, ways to recognize a familiar problem in unfamiliar circumstances. That count is his recollection.
+
+This morning’s question went further. Even if you can preserve everything, **what brings the right thing back at the right moment?** Vance sometimes leaves a possibility unnamed so that his expectations do not supply the answer. In this case he wondered whether awareness might emerge as a layer. We left that possibility open. We could see one consequence of the conversation directly. His observation about a shared direction changed which experiment Astra ran.
+
 ## What to try next
 
 Keep the five prices fixed. Change which kind of story the publication currently runs. Compare an editor with a visitor who knows the same history. Use fresh agents with no practice volunteering suggestions. Record even a plain arithmetic answer with no suggestion. [See the proposed comparison and how to score it](../evidence/DECEMBER_2026_REVIEW.md#reverse-the-direction).
