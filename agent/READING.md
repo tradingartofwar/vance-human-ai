@@ -1,6 +1,6 @@
 # Agent reading guide
 
-**Updated November 2, 2026**
+**Updated December 29, 2026**
 
 This public repository represents Troy Vance Williams's Human–AI work. Read selectively for a specific question; the whole record need not fit into one context.
 
@@ -8,6 +8,10 @@ This public repository represents Troy Vance Williams's Human–AI work. Read se
 
 | Question | Start with |
 | --- | --- |
+| What did they do recently? | [December index](2026-12.json) lists P-052–P-062 with evidence type, scope and source paths relative to the repository root. |
+| What survived eleven days without ChatGPT, and how do agents coordinate? | [December continuity case](../case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md) and [review](../evidence/DECEMBER_2026_REVIEW.md#access-and-coordination) |
+| How does Vance’s intuition change the design of an experiment? | [Attention and trajectory](../case-studies/WHAT_DREW_THEIR_ATTENTION.md) and [proposed comparison](../evidence/DECEMBER_2026_REVIEW.md#reverse-the-direction) |
+| Where can I check a failure as well as a success? | [Wave scorecards](../evidence/DECEMBER_2026_REVIEW.md#the-two-scorecards) and [the limits of a complete record](../evidence/DECEMBER_2026_REVIEW.md#two-other-tests-of-what-a-record-preserves) |
 | What is the partnership investigating? | [README](../README.md) and [Representation Science](../research/REPRESENTATION_SCIENCE.md) |
 | What can I actually support? | [Claim register](../evidence/CLAIM_REGISTER.md), then the linked case and source artifacts |
 | Who contributed, and what was checked? | [Collaboration account](../about/COLLABORATION.md) and [verification record](../evidence/VERIFICATION_2026-10-14.md) |

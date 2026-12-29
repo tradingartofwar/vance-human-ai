@@ -1,0 +1,95 @@
+{
+  "as_of": "2026-12-29",
+  "scope": "December additions only. Use the full claim register for earlier work.",
+  "register": "evidence/CLAIM_REGISTER.md",
+  "claims": [
+    {
+      "id": "P-052",
+      "topic": "Testing an improvement",
+      "claim": "The original and combined wave rankings found openings on 14 and 16 of 16 lineups, respectively, then 16 and 15 of 16 in a second set.",
+      "evidence": "Public scorecard recount",
+      "source": "evidence/DECEMBER_2026_REVIEW.md#the-two-scorecards",
+      "limit": "Two finite sets. Recounting saved outcomes does not establish a generally better method."
+    },
+    {
+      "id": "P-053",
+      "topic": "Continuity during lost access",
+      "claim": "Vance reports losing ChatGPT access December 10 and regaining it December 21. The research record documents continued work with Neon in Antigravity.",
+      "evidence": "Participant account and public provenance",
+      "source": "case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#the-interruption-made-authorship-a-practical-problem",
+      "limit": "Account-specific dates. No estimate of productivity retained."
+    },
+    {
+      "id": "P-054",
+      "topic": "Attributing review",
+      "claim": "The December 20 review credits Claude, covers titles and statuses for #1–#124 and describes five in-depth checks. The December 21 index organizes six candidates.",
+      "evidence": "Public document inspection",
+      "source": "case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#the-interruption-made-authorship-a-practical-problem",
+      "limit": "Cross-model review. Mathematical peer review remains open."
+    },
+    {
+      "id": "P-055",
+      "topic": "Coordinating a handoff",
+      "claim": "The December 21 division of roles separates coordination, routing, investigation and checking outcomes. A dated recovery check found a gap in evidence of recent monitoring.",
+      "evidence": "Operational account",
+      "source": "case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#how-a-question-moves-now",
+      "limit": "Private board. The assignment of a role gives no guarantee of delivery or execution."
+    },
+    {
+      "id": "P-056",
+      "topic": "Separating access from awareness",
+      "claim": "Vance distinguished attention from awareness and asked whether the unit of work included all three agents. The coordinator had different access to the three riddle tasks.",
+      "evidence": "First-person observation and interpretation",
+      "source": "case-studies/WHAT_DREW_THEIR_ATTENTION.md#who-was-doing-the-remembering",
+      "limit": "Reportability and a person’s experience answer different questions. No conclusion about AI consciousness."
+    },
+    {
+      "id": "P-057",
+      "topic": "Selective interruption",
+      "claim": "With monitoring requested, two agents flagged seven decisions and left eleven unflagged across nine paired scenarios, matching the advance keys.",
+      "evidence": "Session observation",
+      "source": "case-studies/WHAT_DREW_THEIR_ATTENTION.md#who-was-doing-the-remembering",
+      "limit": "Repeated participants and constructed choices. Silence does not reveal internal processing."
+    },
+    {
+      "id": "P-058",
+      "topic": "Following a project direction",
+      "claim": "Two returning agents volunteered different atlas leads during proofreading and the same recipe during a price calculation.",
+      "evidence": "Session observation",
+      "source": "case-studies/WHAT_DREW_THEIR_ATTENTION.md#vance-changed-the-question-again",
+      "limit": "Prior practice and the appeal of the listings are alternative explanations."
+    },
+    {
+      "id": "P-059",
+      "topic": "Combining incidental details",
+      "claim": "Both agents identified the duplicate code and volunteered the unique inn fitting their own three constraints before a direct choice question.",
+      "evidence": "Session observation and public decision reconstruction",
+      "source": "evidence/DECEMBER_2026_REVIEW.md#the-eight-inns",
+      "limit": "The selection can be checked. The origin and timing of the connection cannot be reconstructed from the table."
+    },
+    {
+      "id": "P-060",
+      "topic": "Testing alternative explanations",
+      "claim": "The proposed four-context comparison varies current purpose and team membership while holding the listings fixed.",
+      "evidence": "Proposed experiment",
+      "source": "evidence/DECEMBER_2026_REVIEW.md#reverse-the-direction",
+      "limit": "Unrun at the December 29 checkpoint. An initial four replies would be exploratory."
+    },
+    {
+      "id": "P-061",
+      "topic": "Testing the limits of summaries",
+      "claim": "The December 16 studies report three extra certifications over the comparison bounds in six fault-tree cases, and one silent error versus six for a flat summary across twelve decision queries.",
+      "evidence": "Private reports and saved grade inspection",
+      "source": "evidence/DECEMBER_2026_REVIEW.md#two-other-tests-of-what-a-record-preserves",
+      "limit": "Controlled examples. No fresh replay or inference about general AI retrieval."
+    },
+    {
+      "id": "P-062",
+      "topic": "Parallel review",
+      "claim": "Three roles reviewed a fictional packet. Two reviewers each detected all three main issues. The third clarified the first question to resolve.",
+      "evidence": "Tabletop observation",
+      "source": "evidence/DECEMBER_2026_REVIEW.md#a-practical-transfer-question",
+      "limit": "One invented example. The benefit over one careful reviewer remains unmeasured."
+    }
+  ]
+}
