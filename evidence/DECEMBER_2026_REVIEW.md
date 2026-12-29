@@ -23,6 +23,16 @@ The December 29 recount used JavaScript on the tab-separated files. All attempte
 
 The account-specific dates are Vance’s report, checked against the team’s December recovery record. The December 21 role agreement, a reply acknowledging the backup pause, and the December 26 handoff distinguish assigned responsibility, actual receipt and the last observed monitor state. This review did not test today’s monitoring, restore an account or measure an outage across the service.
 
+## Field Coherence
+
+**P-063 · First-person observation.** On December 29 Vance distinguished the date his access returned from the day he recognized his renewed ability to move across responsibilities. He also reconsidered how much his coordination burden had influenced an earlier judgment. The eight days measure the gap between two reported dates. They do not measure a technical recovery time. The [November concept draft](https://github.com/tradingartofwar/vance-human-ai/blob/1ff4ddf882aaa301546182ab669901f40f3a7a9e/research/FIELD_COHERENCE.md) predates this account and remains a working proposal.
+
+**P-064 · One handoff.** Astra checked the dated coordination record for the research conversation. It contained an acknowledgment from Dot, Vance’s reported completion relayed by Mission Control and a closed reminder. The check establishes that the record was updated. Whether Vance opened the thread comes from his account. This was one example on the day he noticed the difference. It cannot explain the overall change.
+
+**What could correct this account?** On comparable days, record what Vance had to reconstruct when he resumed work. Later compare those impressions with dated commitments. Did the next action resurface when it mattered? Did a finished task prompt another reminder? Did an obligation quietly lapse? A day that felt easier while important work went missing would count against the broader interpretation.
+
+Vance requested public preservation of [this experience](../case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#field-coherence--the-second-recovery). Astra prepared the summary and kept the underlying correspondence and business details private. No independent evaluation or measured productivity gain is claimed.
+
 ## Two other tests of what a record preserves
 
 **P-061.** The December 16 Representation Science reports describe two controlled tests. The underlying project is private at this review. A reader cannot reproduce either result from this page alone.
