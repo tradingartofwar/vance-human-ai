@@ -8,8 +8,9 @@ This public repository represents Troy Vance Williams's Human–AI work. Read se
 
 | Question | Start with |
 | --- | --- |
-| What did they do recently? | [December index](2026-12.json) lists P-052–P-064 with evidence type, scope and source paths relative to the repository root. |
+| What did they do recently? | [December index](2026-12.json) lists P-052–P-065 with evidence type, scope and source paths relative to the repository root. |
 | What does Field Coherence feel like, and how could we tell if it works? | [The second recovery](../case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#field-coherence--the-second-recovery) pairs Vance’s account with [a handoff and a proposed check](../evidence/DECEMBER_2026_REVIEW.md#field-coherence). |
+| How could someone recognize a loss of coordination before a major decision? | [A question for the reader](../case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#before-a-consequential-decision) and [a proposed test](../evidence/DECEMBER_2026_REVIEW.md#testing-for-a-quiet-loss-of-coordination). No automated warning has been demonstrated. |
 | What survived eleven days without ChatGPT, and how do agents coordinate? | [December continuity case](../case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md) and [review](../evidence/DECEMBER_2026_REVIEW.md#access-and-coordination) |
 | How does Vance’s intuition change the design of an experiment? | [Attention and trajectory](../case-studies/WHAT_DREW_THEIR_ATTENTION.md) and [proposed comparison](../evidence/DECEMBER_2026_REVIEW.md#reverse-the-direction) |
 | Where can I check a failure as well as a success? | [Wave scorecards](../evidence/DECEMBER_2026_REVIEW.md#the-two-scorecards) and [the limits of a complete record](../evidence/DECEMBER_2026_REVIEW.md#two-other-tests-of-what-a-record-preserves) |
