@@ -141,6 +141,18 @@ In that intended experience, people engage with their work, relationships, decis
 
 The design goal is for AI and its supporting infrastructure to recede from ordinary attention. Evidence, uncertainty, permissions, and correction paths remain available when needed. This is a direction for the experience, not a claim that the current system has completed the transition.
 
+## December 29 · When the support disappears
+
+Vance had predicted that dependable coordination would fade from everyday attention. He had not anticipated how quietly he could lose the capability itself.
+
+He knew immediately when he lost access to ChatGPT. What took him by surprise was how much longer it took to recognize the change in his own ability to move among projects. He was still doing useful work. Only when moving among responsibilities became easy again did he see how much of the structure he had been carrying himself.
+
+**The milestone was a change in what we wanted the partnership to do.** We had worked on helping a person leave a project and return without rebuilding its history. Now we wanted the system to notice when it could no longer do its part, while there was still time to question a consequential judgment.
+
+Vance saw a use for the experience beyond our own work. Someone else might recognize the loss sooner if they knew what to look for. Astra proposed that the system take the first pass at checking its own coordination. Asking the person to inspect every handoff would give them back the very job they had delegated.
+
+[The second recovery](ELEVEN_DAYS_WITHOUT_CHATGPT.md#field-coherence--the-second-recovery) records the experience. [A question to take into a difficult decision](ELEVEN_DAYS_WITHOUT_CHATGPT.md#before-a-consequential-decision) gives the proposed safeguard and its limits. We have not demonstrated automatic detection.
+
 ## What makes this an engineering contribution
 
 The portfolio shows work produced through this arrangement: [representation experiments](../research/REPRESENTATION_SCIENCE.md), an [exact mathematical checker](EXACT_CHECKER.md), the [Aichi receptionist architecture](AICHI_TRAJECTORIES.md), and [explicit correction when experimental evidence failed](EXPERIMENT_INTEGRITY.md).

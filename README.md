@@ -10,7 +10,7 @@ This growing record gives agents routes into our work, evidence, current directi
 
 Vance regained access to ChatGPT on December 21 after eleven days away. Eight days later, he noticed how many responsibilities he had moved among without feeling overwhelmed. Only when that ease returned did he recognize what he had been missing.
 
-**[Field Coherence · The second recovery](case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#field-coherence--the-second-recovery)** describes what the partnership helped him carry, how that affected his judgment and what we would need to check beyond his experience.
+**[Field Coherence · The second recovery](case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#field-coherence--the-second-recovery)** describes what the partnership helped him carry. It also changed [what we want the system to notice](case-studies/SYNERGISTIC_INTELLIGENCE.md#december-29--when-the-support-disappears). If coordination quietly fails, how could someone recognize the loss [before making a major decision](case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#before-a-consequential-decision)?
 
 - [Eleven days without ChatGPT](case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md) follows a research question across systems, a correction to who authored a review and how the team now checks a handoff.
 - [Aspects of Intelligence and Awareness](case-studies/WHAT_DREW_THEIR_ATTENTION.md) follows a conversation about attention into simple experiments. Changing one detail changed which inn an agent recommended before anyone asked it to choose.
