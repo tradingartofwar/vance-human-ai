@@ -1,6 +1,6 @@
 # Eleven days without ChatGPT
 
-*December 2026 · P-052–P-055 and P-063–P-064 · Operational account and public research records*
+*December 2026 · P-052–P-055 and P-063–P-065 · Operational account and public research records*
 
 When Vance Williams lost access to ChatGPT on December 10, a research question had already crossed several conversations. He could still point another collaborator to the question, the proposed answer, the predictions and the case that broke the pattern. The practical test was whether someone else could pick up that work.
 
@@ -68,6 +68,22 @@ One small handoff shows what that looks like. Vance wanted to return to an inqui
 That example shows one commitment being carried through a change of plan. The wider experience is Vance’s own account. He credits Astra, Dot, the other participants and the records between them with helping him keep his bearings. We do not know exactly when the change occurred, which part of the arrangement mattered most or whether all commitments survived the interruption.
 
 [December 29 evidence and a way to challenge this interpretation](../evidence/DECEMBER_2026_REVIEW.md#field-coherence) · P-063 and P-064
+
+## Before a consequential decision
+
+Vance wanted someone who encounters this for the first time to have a question he didn't know to ask.
+
+**What changed in the work itself, and what am I now having to remember, reconnect or chase down that used to come back to me?**
+
+Both can change at once. Suppose a project suddenly seems impossible to keep up with. A supplier really has pushed a delivery back a week. At the same time, you’ve started reopening three conversations every morning to find out who is waiting on whom. The delay and the extra work of rediscovering it have different remedies.
+
+A useful assistant could check one consequential handoff against the latest record it is authorized to read. Did a reply arrive? Did the plan change with it? Does the person making the decision know? A helpful warning in this fictional example might be as short as this.
+
+> The supplier moved delivery to Friday. The plan still says Monday. I can't confirm that the person scheduling the crew has seen the change.
+
+That gives the person a specific discrepancy to resolve. If the assistant has lost access to the source, it should say which fact it can no longer verify. And if the same outage disables the warning itself, the absence of a warning tells the person very little.
+
+This is a proposed use of Field Coherence. [How we could test it](../evidence/DECEMBER_2026_REVIEW.md#testing-for-a-quiet-loss-of-coordination) · P-065
 
 ## Where this led
 
