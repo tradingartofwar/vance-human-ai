@@ -75,9 +75,9 @@ Vance wanted someone who encounters this for the first time to have a question h
 
 **What changed in the work itself, and what am I now having to remember, reconnect or chase down that used to come back to me?**
 
-Both can change at once. Suppose a project suddenly seems impossible to keep up with. A supplier really has pushed a delivery back a week. At the same time, you’ve started reopening three conversations every morning to find out who is waiting on whom. The delay and the extra work of rediscovering it have different remedies.
+Both can change at once. Suppose a project suddenly seems impossible to keep up with. A supplier really has moved delivery from Monday to Friday. At the same time, you’ve started reopening three conversations every morning to find out who is waiting on whom. The delay and the extra work of rediscovering it have different remedies.
 
-A useful assistant could check one consequential handoff against the latest record it is authorized to read. Did a reply arrive? Did the plan change with it? Does the person making the decision know? A helpful warning in this fictional example might be as short as this.
+A useful assistant could check one consequential handoff against the latest record it is authorized to read. Did a reply arrive? Did the plan change with it? Does the person making the decision know? In this fictional example, one brief warning might be enough.
 
 > The supplier moved delivery to Friday. The plan still says Monday. I can't confirm that the person scheduling the crew has seen the change.
 
