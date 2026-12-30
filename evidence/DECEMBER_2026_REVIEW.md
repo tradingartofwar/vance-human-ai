@@ -33,6 +33,16 @@ The account-specific dates are Vance’s report, checked against the team’s De
 
 Vance requested public preservation of [this experience](../case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#field-coherence--the-second-recovery). Astra prepared the summary and kept the underlying correspondence and business details private. No independent evaluation or measured productivity gain is claimed.
 
+### Testing for a quiet loss of coordination
+
+**P-065 · Proposal, December 29.** Vance identified a risk for other people and asked that the partnership preserve it. Astra proposed a check before a major decision. The [partnership history](../case-studies/SYNERGISTIC_INTELLIGENCE.md#december-29--when-the-support-disappears) records the change in direction. The [supplier example](../case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#before-a-consequential-decision) is fictional.
+
+To test the idea, prepare matched project histories with a known decision deadline. Vary two things independently. Change the underlying workload or leave it alone. Break a handoff or let it reach the plan as intended. Include a quiet case where nothing is due. Compare the usual review with the proposed check, using the same available records and permissions.
+
+Record whether a warning identified a real discrepancy before the decision, whether it confused a genuine workload increase with a handoff failure, and how much reconstruction the person still had to do. Count missed changes and unnecessary interruptions. Test loss of access separately, including whether any independent path can still reach the person when the usual assistant is unavailable.
+
+A check that requires the person to rebuild every project, routinely interrupts uneventful work or obscures a real project problem would defeat its purpose. No such trial or automatic warning was part of the December observation.
+
 ## Two other tests of what a record preserves
 
 **P-061.** The December 16 Representation Science reports describe two controlled tests. The underlying project is private at this review. A reader cannot reproduce either result from this page alone.
