@@ -106,6 +106,14 @@
       "evidence": "Private coordination record inspected",
       "source": "evidence/DECEMBER_2026_REVIEW.md#field-coherence",
       "limit": "One recorded handoff. No measure of system-wide reliability or time saved."
+    },
+    {
+      "id": "P-065",
+      "topic": "Noticing a loss of Field Coherence",
+      "claim": "Vance identified the risk of judging an undertaking without noticing a loss of coordination. The partnership proposed checking a consequential handoff against available evidence before a major decision.",
+      "evidence": "Design proposal based on a first-person account",
+      "source": "evidence/DECEMBER_2026_REVIEW.md#testing-for-a-quiet-loss-of-coordination",
+      "limit": "No automatic detection was demonstrated. Workload and coordination can both change, and the usual warning channel may itself be unavailable."
     }
   ]
 }
