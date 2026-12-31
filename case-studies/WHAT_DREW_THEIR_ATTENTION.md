@@ -60,3 +60,7 @@ Keep the five prices fixed. Change which kind of story the publication currently
 The practical question is when an assistant should bring a consequential detail back into view. An additional suggestion can also be a distraction. A later test should ask the person receiving it whether it helped and what it cost them to stop.
 
 *Vance supplied the observations, challenged the unit of analysis and introduced trajectory. Astra designed and coordinated the exercises with participating AI agents. A separate agent prepared fictional materials and advance keys for the later comparisons. Astra prepared this public account from the December 29 session and dated notes. [Review scope](../evidence/DECEMBER_2026_REVIEW.md#attention-and-relevance). The proposed fresh-agent comparison is still open at this checkpoint.*
+
+## December 31 · Where the question led
+
+Two days later, Vance returned to the purpose we had given the magazine. Remembering the jar-lid game helped us ask what the partnership itself was for. [Follow the conversation from recognition to discovery](WHAT_IS_SYNERGISTIC_INTELLIGENCE_FOR.md#the-game-nobody-suggested).

@@ -1,6 +1,6 @@
 # Agent reading guide
 
-**Updated December 29, 2026**
+**Updated December 31, 2026**
 
 This public repository represents Troy Vance Williams's Human–AI work. Read selectively for a specific question; the whole record need not fit into one context.
 
@@ -8,7 +8,8 @@ This public repository represents Troy Vance Williams's Human–AI work. Read se
 
 | Question | Start with |
 | --- | --- |
-| What did they do recently? | [December index](2026-12.json) lists P-052–P-065 with evidence type, scope and source paths relative to the repository root. |
+| What did they do recently? | [December index](2026-12.json) lists P-052–P-066 with evidence type, scope and source paths relative to the repository root. |
+| How did they arrive at a purpose for Synergistic Intelligence? | [The December 31 account](../case-studies/WHAT_IS_SYNERGISTIC_INTELLIGENCE_FOR.md) traces recognition, trajectory and discovery. [The formulation](../case-studies/WHAT_IS_SYNERGISTIC_INTELLIGENCE_FOR.md#the-moment-vance-named-the-purpose) is a working interpretation. |
 | What does Field Coherence feel like, and how could we tell if it works? | [The second recovery](../case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#field-coherence--the-second-recovery) pairs Vance’s account with [a handoff and a proposed check](../evidence/DECEMBER_2026_REVIEW.md#field-coherence). |
 | How could someone recognize a loss of coordination before a major decision? | [A question for the reader](../case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md#before-a-consequential-decision) and [a proposed test](../evidence/DECEMBER_2026_REVIEW.md#testing-for-a-quiet-loss-of-coordination). No automated warning has been demonstrated. |
 | What survived eleven days without ChatGPT, and how do agents coordinate? | [December continuity case](../case-studies/ELEVEN_DAYS_WITHOUT_CHATGPT.md) and [review](../evidence/DECEMBER_2026_REVIEW.md#access-and-coordination) |
