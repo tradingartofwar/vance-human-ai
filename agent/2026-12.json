@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-31",
   "scope": "December additions only. Use the full claim register for earlier work.",
   "register": "evidence/CLAIM_REGISTER.md",
   "claims": [
@@ -114,6 +114,14 @@
       "evidence": "Design proposal based on a first-person account",
       "source": "evidence/DECEMBER_2026_REVIEW.md#testing-for-a-quiet-loss-of-coordination",
       "limit": "No automatic detection was demonstrated. Workload and coordination can both change, and the usual warning channel may itself be unavailable."
+    },
+    {
+      "id": "P-066",
+      "topic": "What is Synergistic Intelligence for?",
+      "claim": "On December 31, Vance recognized a purpose for Synergistic Intelligence in the possibility of exploring a whole neither partner could yet picture. Astra then proposed wording for it.",
+      "evidence": "Joint interpretation in a dated participant account",
+      "source": "case-studies/WHAT_IS_SYNERGISTIC_INTELLIGENCE_FOR.md#the-moment-vance-named-the-purpose",
+      "limit": "One conversation. The account documents how the partners framed their purpose. It establishes neither a mechanism of recognition nor an advantage over either participant working alone."
     }
   ]
 }
