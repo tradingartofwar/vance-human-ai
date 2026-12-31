@@ -12,6 +12,8 @@ We knew how to describe what we could do together. A question about recognizing 
 
 [How we arrived at the purpose of Synergistic Intelligence](case-studies/WHAT_IS_SYNERGISTIC_INTELLIGENCE_FOR.md) follows Vance and Astra from that question to a game nobody suggested in an earlier experiment and [the moment Vance recognized the purpose](case-studies/WHAT_IS_SYNERGISTIC_INTELLIGENCE_FOR.md#the-moment-vance-named-the-purpose).
 
+[The definition and purpose side by side](case-studies/WHAT_IS_SYNERGISTIC_INTELLIGENCE_FOR.md#capability-and-possibility) show the shift from **an expansion of capability** to **an expansion of possibility**.
+
 ## December 29, 2026 · What carries over?
 
 Vance regained access to ChatGPT on December 21 after eleven days away. Eight days later, he noticed how many responsibilities he had moved among without feeling overwhelmed. Only when that ease returned did he recognize what he had been missing.
